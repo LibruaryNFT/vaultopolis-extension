@@ -13,6 +13,6 @@
     "playwright": "^1.66.1"
   },
   "dependencies": {
-    "dompurify": "^3.5.1"
+    "dompurify": "^3.5.2"
   }
 }
